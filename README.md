@@ -11,12 +11,12 @@ My journey in Computer Information Systems and Security has led me to develop a 
 
 | Skill                                         | Associated Project         |
 |-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis | <a href="#">Attack & Detect: Meterpreter Reverse Shell</a>|
-| Windows Event Log Analysis and Auditing | <a href="#">Attack & Detect: Meterpreter Reverse Shell</a>|
-| Payload Creation and Delivery | <a href="#">Attack & Detect: Meterpreter Reverse Shell</a>|
-| Threat Detection and IOC Documentation | <a href="#">Attack & Detect: Meterpreter Reverse Shell</a>|
-| Real-Time Alert Configuration | <a href="#">Attack & Detect: Meterpreter Reverse Shell</a>|
-| Troubleshooting and Incident Response | <a href="#">Attack & Detect: Meterpreter Reverse Shell</a>|
+| SIEM Implementation and Log Analysis | <a href="#">[Attack & Detect: Meterpreter Reverse Shell](https://github.com/luketgonz-ctrl/Metasploit-Splunk-Attack-and-Detect)</a>|
+| Windows Event Log Analysis and Auditing | <a href="#">[Attack & Detect: Meterpreter Reverse Shell](https://github.com/luketgonz-ctrl/Metasploit-Splunk-Attack-and-Detect)</a>|
+| Payload Creation and Delivery | <a href="#">[Attack & Detect: Meterpreter Reverse Shell](https://github.com/luketgonz-ctrl/Metasploit-Splunk-Attack-and-Detect)</a>|
+| Threat Detection and IOC Documentation | <a href="#">[Attack & Detect: Meterpreter Reverse Shell](https://github.com/luketgonz-ctrl/Metasploit-Splunk-Attack-and-Detect)</a>|
+| Real-Time Alert Configuration | <a href="#">[Attack & Detect: Meterpreter Reverse Shell](https://github.com/luketgonz-ctrl/Metasploit-Splunk-Attack-and-Detect)</a>|
+| Troubleshooting and Incident Response | <a href="#">[Attack & Detect: Meterpreter Reverse Shell](https://github.com/luketgonz-ctrl/Metasploit-Splunk-Attack-and-Detect)</a>|
 
 ## Tools
 
@@ -47,4 +47,4 @@ No certifications yet — currently focused on building hands-on project experie
 
 ## Projects
 
-- <a href="#">**Attack & Detect: Meterpreter Reverse Shell with Splunk Detection**</a> — Built a home lab using VMware, Kali Linux and Windows 10 to simulate a full cyberattack lifecycle. Created and delivered a Meterpreter reverse shell payload, gained remote access, configured Splunk SIEM for log ingestion, detected the attack using Windows Event Log analysis, and built a real-time High severity detection alert.
+- <a href="#">**[Attack & Detect: Meterpreter Reverse Shell with Splunk Detection](https://github.com/luketgonz-ctrl/Metasploit-Splunk-Attack-and-Detect)**</a> — Built a home lab using VMware, Kali Linux and Windows 10 to simulate a full cyberattack lifecycle. Created and delivered a Meterpreter reverse shell payload, gained remote access, configured Splunk SIEM for log ingestion, detected the attack using Windows Event Log analysis, and built a real-time High severity detection alert.
